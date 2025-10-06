@@ -1,0 +1,83 @@
+/* styles.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #333;
+    margin-top: 50px;
+}
+
+.dice {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.die {
+    width: 80px;
+    height: 80px;
+    margin: 10px;
+    background-color: #fff;
+    border: 2px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #f4f4f4;
+}
+
+.betting {
+    margin-top: 30px;
+}
+
+.bet-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.bet-button:hover {
+    background-color: #45a049;
+}
+
+.roll-btn {
+    background-color: #FF5733;
+    color: white;
+    border: none;
+    padding: 20px 50px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.roll-btn:hover {
+    background-color: #d9534f;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}

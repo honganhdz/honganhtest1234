@@ -1,0 +1,47 @@
+*{margin:0;padding: 0; box-sizing: border-box}
+header{
+    display: flex;
+    padding: 0px 20px;
+    justify-content: space-between;
+    background-color: lavender;
+    align-items: center;
+}
+header .logo{
+    width:30%;
+    text-transform: uppercase;
+}
+header .menu{
+    display:flex;
+    /* xoay ngang list item */
+    list-style: none;
+}
+header ul.menu>li{
+    padding:15px 20px;
+    /* phần đệm cách nhau */
+    border-right:1px solid black;
+    /* border dọc  */
+}
+header ul.menu>li:last-child{
+    border: none;
+}
+header ul.menu>li>ul{
+    position:absolute;
+    background-color: gray;
+    list-style: none;
+    /* bỏ hết dấu chấm */
+    top:42px;
+    width:170px;
+    display:none;
+    /* ẩn đi dropdown */
+}
+header ul.menu>li:hover>ul{
+    display:block;
+}
+header ul.menu>li>ul>li:hover{
+    background-color:yellow;
+}
+header ul.menu>li>ul>li{
+    padding:10px;
+    border-bottom: 1px solid black;
+    /* solid để phân tách */
+}

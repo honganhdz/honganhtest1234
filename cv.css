@@ -1,0 +1,80 @@
+body{
+    font-family: Arial,sans-serif;
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413') no-repeat center center fixed;
+    background-size:cover;
+    margin:0;
+    padding:0;
+}
+.container{
+    width:70%;
+    /* thu hẹp lại */
+    margin:auto;
+    /* ra giữa */
+    background: rgba(255,255,255,0.8);
+    padding: 20px;
+    /* cách nhau 20px */
+}
+.header{
+    
+    text-align: center;
+    background: #333;
+    /* phần đen trên cùng */
+    color:white;
+    /* chữ trắng */
+    padding:30px 0;
+    border-radius:10px;
+    /* bóp méo cạnh khung đen xám */
+}
+.header img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border: white solid;
+}
+.header h1{
+    letter-spacing: 5px;
+    /* chiều dọc thẻ h cách nhau 5px */
+    margin:10px;
+    /* chiều dọc cách lề 10px */
+}
+
+.header h2{
+    background:red;
+    display: inline-block;
+    padding: 5px 15px;
+    /* khoảng cách từ mép chữ đến hết ô chữ */
+    border-radius: 20px;
+    /* bóp méo tròn góc  */
+    margin-bottom:10px;
+    /* cách lề dưới */
+}
+.section{
+    display: flex; 
+    /* bắt đầu cho các section sang ngang */
+    justify-content: space-between;
+    /* căn giữa tự động các ô nội dung */
+}
+.box{
+    width: 48%;
+    /* chuyển language vào lề đầu */
+    background: lavender;
+    /* màu nền của box */
+    padding:3px;
+    /* cách nhau 16px giữa các tiêu đề chính, có ngăn cách ở giữa không chạm nhau */
+    border-radius:15px;
+    color:black;
+}
+h3{
+    text-align:center;
+    
+    /* các tiêu đề như contact,education,skill được căn giữa */
+    border-bottom: 2px solid  green;
+    /* các border của h3  */
+    margin-bottom: 15px;
+    padding-bottom:5px;
+}
+
+.php { background: green; width:30% }
+.js { background: orange; width:50%}
+.csharp { background: purple; width:70%}
+.mobile { background: orangered; }ju                  
